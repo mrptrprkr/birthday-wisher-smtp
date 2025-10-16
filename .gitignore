@@ -1,0 +1,45 @@
+# ------------------------
+# Python / Virtualenv
+# ------------------------
+.venv/
+venv/
+env/
+
+# Python caches / bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# ------------------------
+# Build artefacts
+# ------------------------
+build/
+dist/
+*.egg-info/
+
+# ------------------------
+# Poetry
+# ------------------------
+# poetry.lock
+
+# ------------------------
+# Test / Coverage
+# ------------------------
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ------------------------
+# Editor / IDE
+# ------------------------
+.vscode/
+.idea/
+
+# ------------------------
+# OS junk
+# ------------------------
+.DS_Store
+Thumbs.db
